@@ -13,19 +13,19 @@ Cozy Cup Cafe is a simple, responsive website showcasing a small cafe menu. It d
 
 ## Screen Captures
 
-![Home view](img/homepage.png)
+![Home view](img/home.png)
 
 Home view with hero banner and featured items.
 
-![Menu view](img/menupage.png)
+![Menu view](img/menu.png)
 
 Menu view showing food items.
 
-![About us view](img/aboutuspage.png)
+![About us view](img/about.png)
 
 about us section.
 
-![Contact view](img/contactuspage.png)
+![Contact view](img/contact.png)
 
 Contact section and location map.
 

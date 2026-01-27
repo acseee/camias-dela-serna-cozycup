@@ -1,52 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CozyCup Café | Your Daily Escape</title>
+    <!-- CSS -->
     <link rel="stylesheet" href="css/styles.css">
-    <title>CozyCup Café</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <header>
         <nav>
             <div class="logo">
-                <img src="img/logo.png" alt="CozyCup Café Logo">
+                <h1 style="font-family: 'Playfair Display'; font-size: 1.5rem; letter-spacing: 2px;">COZYCUP</h1>
             </div>
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About Us</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <section id="home" class="hero">
-        <h1>Welcome to CozyCup Café</h1>
-        <p>Discover Your Perfect Brew</p>
-        <a href="#menu" class="cta-button">Explore Menu</a>
+        <h1>Your Daily Escape,<br>One Cup at a Time</h1>
+        <p>Experience the rich, earthy flavors of premium Palawan coffee beans, sustainably sourced and roasted to
+            perfection in every cup.</p>
+        <a href="#menu" class="cta-button">Explore Our Menu</a>
     </section>
 
     <section id="menu" class="menu">
-        <h2>Our Menu</h2>
-        <p>borger</p>
-        <p>fries</p>
-        <p>shake</p>
-        
+        <h2>Curated Menu</h2>
+        <div class="menu-grid">
+            <!-- Signature Brews -->
+            <div class="menu-category">
+                <i class="fa-solid fa-mug-hot" style="font-size: 2.5rem; color: var(--sage); margin-bottom: 20px;"></i>
+                <h3>Signature Brews</h3>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Palawan Honey Latte</h4>
+                        <p>Infused with wild local honey</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Sea Salt Caramel Macchiato</h4>
+                        <p>Perfectly balanced sweet & salty</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Cold Brew Vanilla</h4>
+                        <p>12-hour steep, silky smooth</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artisan Pastries -->
+            <div class="menu-category">
+                <i class="fa-solid fa-bread-slice"
+                    style="font-size: 2.5rem; color: var(--sage); margin-bottom: 20px;"></i>
+                <h3>Artisan Pastries</h3>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Ube Macapuno Cake</h4>
+                        <p>Traditional Filipino flavors</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Homemade Almond Croissants</h4>
+                        <p>Buttery, flaky, and golden</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Savory Bites -->
+            <div class="menu-category">
+                <i class="fa-solid fa-utensils" style="font-size: 2.5rem; color: var(--sage); margin-bottom: 20px;"></i>
+                <h3>Savory Bites</h3>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Adobo Flakes Panini</h4>
+                        <p>Palawan-style savory adobo</p>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="item-info">
+                        <h4>Roasted Herb Chicken Sandwich</h4>
+                        <p>Fresh herbs and sourdough</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
     <section id="about" class="about">
-        <h2>About Us</h2>
-        <p>Discover the story behind CozyCup Café...</p>
+        <div class="about-content">
+            <h2>Our Story</h2>
+            <p>Founded by <strong>Marco Dela Serna</strong> and <strong>Ace Camias</strong>, CozyCup Café began as a
+                dream in the heart of Puerto Princesa. Our mission is to celebrate Palawan's local coffee culture by
+                bridging the gap between farm and cup. We believe every brew tells a story of the land and the community
+                that cultivates it.</p>
+        </div>
     </section>
 
     <section id="contact" class="contact">
-        <h2>Contact Us</h2>
-        <p>Have questions or feedback? Reach out to us...</p>
+        <h2>Visit Us</h2>
+        <div class="contact-info">
+            <div class="info-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <h4>Address</h4>
+                <p>PSU Road, Puerto Princesa City, Palawan</p>
+            </div>
+            <div class="info-box">
+                <i class="fa-solid fa-clock"></i>
+                <h4>Opening Hours</h4>
+                <p>Mon-Sun | 7:00 AM - 9:00 PM</p>
+            </div>
+            <div class="info-box">
+                <i class="fa-solid fa-phone"></i>
+                <h4>Contact</h4>
+                <p>+63 912 345 6789</p>
+            </div>
+        </div>
     </section>
 
     <footer>
-        <p>&copy; 2023 CozyCup Café. All rights reserved.</p>
+        <div class="footer-socials">
+            <p style="margin-bottom: 20px; font-family: 'Playfair Display';">Connect with the Founders</p>
+            <div style="display: flex; justify-content: center; gap: 40px;">
+                <div>
+                    <p style="font-size: 0.8rem; margin-bottom: 10px;">Marco Dela Serna</p>
+                    <a href="https://www.facebook.com/marcorye255" target="_blank"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="https://github.com/sudo-marco-dev" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+                <div>
+                    <p style="font-size: 0.8rem; margin-bottom: 10px;">Ace Camias</p>
+                    <a href="https://www.facebook.com/ace.camias.5" target="_blank"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="https://github.com/acseee" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-authors">
+            <p>&copy; 2026 CozyCup Café. Premium Artisan Experience.</p>
+        </div>
     </footer>
 </body>
+
 </html>
